@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* only in new link for one time  */
+      a:link {
+        color: rgb(9, 29, 173);
+      }
+
+      a:visited {
+        color: rgb(214, 22, 150);
+      }
+
+      a:active {
+        color: rgb(76, 189, 5);
+      }
+
+      h1:active {
+        background-color: red;
+        color: white;
+      }
+
+      button:hover {
+        background-color: black;
+        color: white;
+       
+      }
+
+      ul > li:first-child {
+        background-color: rgb(195, 107, 202);
+      }
+      ul > li:last-child {
+        background-color: rgb(76, 236, 76);
+      }
+      ul > li:nth-child(3) {
+        background-color: rgb(67, 143, 231);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Learn Pesudo Class Selectors</h1>
+    <!-- 
+    they are represented using colon symbol -> :
+    1) :link <-- only used in anchor tag
+    2) :active
+    3) :visited   <-- only used in anchor tag
+    4) :hover
+    5) :first-child
+    6) :last-child
+    7) :nth-child()
+    -->
+
+    <a href="https://www.ajio.com">Ajio</a>
+
+    <br /><br />
+
+    <a href="https://www.healthkart.com">HealthKart</a>
+
+    <br /><br />
+
+    <button >Hover me</button>
+
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JS</li>
+      <li>REACT</li>
+      <li>NODE</li>
+    </ul>
+  </body>
+</html>

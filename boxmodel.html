@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background:linear-gradient(45deg,
+        rgb(237, 92, 92),
+         rgb(113, 113, 228),
+        rgb(226, 188, 116)
+        );
+      }
+      div{
+        height: 200px;
+        width: 200px;
+      }
+      
+      .box1 {
+        background-color: rgb(151, 62, 148);
+        border: 10px solid black;
+        padding: 40px 18px 10px 20px;
+        /* padding: top right bottom left */
+        margin: 20px; 
+        box-sizing: content-box;
+      }
+      .box2 {
+        background-color: rgb(0, 234, 255);
+        border: 10px solid black;
+        padding: 20px;
+        box-sizing: border-box;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Learn Box model</h1>
+
+    <div class="box1">
+      BOX1: Content Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+      Vitae ipsa aut aperiam, reprehenderit ipsum, vel dicta autem debitis sit
+      officia expedita aspernatur. Quis, tenetur sint deserunt voluptatum
+      architecto nostrum reprehenderit!
+    </div>
+      <br><br>
+    <div class="box2">
+      BOX2: Content Lorem ipsum dolor sit amet, consectetur adipisicing elit. A
+      voluptas delectus voluptatem officiis ipsum eveniet.
+    </div>
+  </body>
+</html>

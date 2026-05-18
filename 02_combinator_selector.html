@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: linear-gradient(
+          45deg,
+          rgb(199, 143, 202),
+          rgb(209, 157, 240),
+          rgb(83, 201, 224),
+          rgb(36, 232, 151)
+        );
+      }
+      /* DESCENDENT */
+      section div {
+        font-size: 20px;
+        background-color: rgb(118, 219, 78);
+        color: white;
+      }
+
+      /* CHILD */
+      section > div{
+         font-size: 20px;
+        background-color: rgb(56, 89, 207);
+        color: white;
+      }
+
+      /* GENERAL SIBLINGS */
+      section ~ div{
+         font-size: 20px;
+        background-color: aqua;
+        color: rgb(22, 21, 21);
+      }
+
+      /* ADJACENT SIBLING */
+      section + div{
+         font-size: 20px;
+        background-color: rgb(184, 74, 183);
+        color: white;
+      }
+
+    </style>
+  </head>
+  <body>
+    <h1>Learn Combinator Selectors</h1>
+
+    <section>
+      <div>div 1</div>
+      <br>
+      <div>div 2</div>
+      <br>
+      <article>
+        <div>div 3</div>
+        <br>
+        <div>div 4</div>
+        <br>
+      </article>
+      <div>div 5</div>
+      <br>
+    </section>
+
+    <div>div 6</div>
+    <br>
+    <div>div 7</div>
+    <br>
+    <div>div 8</div>
+  </body>
+</html>

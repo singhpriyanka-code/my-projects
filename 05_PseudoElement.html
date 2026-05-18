@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      p::first-letter {
+        font-size: 70px;
+        font-family: sans-serif;
+      }
+      p::first-line {
+        color: red;
+      }
+      p::selection {
+        background-color: rgb(232, 89, 76);
+        color: rgb(215, 214, 214);
+      }
+      h1::after {
+        content: "🩷";
+      }
+      h1::before {
+        content: "🫣";
+      }
+
+      ::marker{
+        color: rgb(27, 244, 92);
+      }
+
+    </style>
+  </head>
+  <body>
+    <h1>Learn Pesudo Element Selectors</h1>
+    <!-- 
+    1) ::first-letter
+    2) ::first-line
+    3) ::selection : used to select the portion of an element that is selected by the user
+    4) ::marker :works with list item and used to select the marker box of list item
+    5) ::after
+    6) ::before
+    -->
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod nemo facere
+      at expedita veniam, pariatur cum laborum ad unde qui amet commodi tenetur
+      quo inventore harum, sit minima eligendi magni ex aperiam? Illo, tenetur
+      voluptas fuga debitis quod obcaecati harum animi itaque vero unde natus
+      assumenda est iure maiores placeat ipsam, culpa quis, quos alias ex!
+      Magnam maxime repellendus impedit, exercitationem, provident deserunt
+      alias aliquam vitae architecto tempora minima? Non iste, explicabo
+      corporis, maiores error quos nam maxime odio illo reiciendis cupiditate a
+      possimus eligendi sunt fugiat commodi expedita incidunt ratione. A numquam
+      consectetur porro in quae delectus non quidem.
+    </p>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+    </ul>
+  </body>
+</html>
